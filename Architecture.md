@@ -1,5 +1,3 @@
-# Architecture
-
 Printyl was developed with extensions and further feature additions in mind.
 That's why we've chosen a modular architecture based on Golang and Docker.
 This architecture contains of the server itself and a LaTeX instance.
