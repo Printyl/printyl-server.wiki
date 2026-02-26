@@ -63,6 +63,8 @@ Following fixes could solve this issue:
 
 Another security concern that has to be considered is storing output files and transfering them only to document author client. Removing generated files after download and using strong authentication is required.
 
+> **Note:** See [Documents](./Documents.md) for more information.
+
 ## Docker
 
 Taking a look into the Docker compose file gives you an overview over the basic parts: Go server and LaTeX instance.
