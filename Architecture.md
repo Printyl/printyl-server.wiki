@@ -61,7 +61,7 @@ Following fixes could solve this issue:
 * Disabling LaTeX Shell access using `--no-shell-escape` flag (see [this stack overflow discussion](https://tex.stackexchange.com/questions/598818/how-can-i-enable-shell-escape))
 * Use strong escaping to prevent injections
 
-Another security concern that has to be considered is storing output files and transfering them only to document author client. Removing generated files after download and using strong authentication is required.
+Another security concern that has to be considered is storing output files and transferring them only to document author client. Removing generated files after download and using strong authentication is required.
 
 > **Note:** See [Documents](./Documents.md) for more information.
 

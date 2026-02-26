@@ -10,10 +10,10 @@ Following section shows an example communication between server and client.
 The following diagram is used for overview only, real requests/responses can differ!
 
 A client wants an overview over all available documents on the server.
-After receiving them with id, name and short description, the user selects to fill the form.  
+After receiving them with ID, name and short description, the user selects to fill the form.  
 The client requests the form and the user fills it out.
-Afterwards, the data is sent back to the server who starts a LaTeX compiling thread.
-After a successful compilation, the client is able to download the compilated PDF file.
+Afterward, the data is sent back to the server who starts a LaTeX compiling thread.
+After a successful compilation, the client is able to download the compiled PDF file.
 
 ```mermaid
 sequenceDiagram

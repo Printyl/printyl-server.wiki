@@ -1,1 +1,1 @@
-Welcome to the printyl-server wiki!
+Welcome to the Printyl Server wiki!
